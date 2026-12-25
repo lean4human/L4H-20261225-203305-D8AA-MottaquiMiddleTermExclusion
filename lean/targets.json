@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-203305-D8AA-MottaquiMiddleTermExclusion",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "12c80895c98eb7f60e1a9415de3a136c11daacb0e4cc2f9e688f57d32b0390bd",
+      "source": {
+        "revision": "e9f5695baf8dab327f376918fdef7fe8ad8e314f",
+        "path": "README.md",
+        "sha256": "53d4989ff34462ed5b2cf621712715f8be1eec9fb18bdfe2ac6d64432cfd40b4",
+        "authors": [
+          "Mottaqui Karim"
+        ],
+        "locator": "Mottaqui Karim, OEIS A398403, revision twelve, line seven, opening assertion about the middle term of a run, with the run convention on line six.",
+        "prior_credit": "Mottaqui Karim states and proves this exclusion in the second comment of A398403, using the sequence introduced by Zak Seidov."
+      },
+      "reading": {
+        "en": {
+          "statement": "A semiprime is a product of two primes, which may coincide. For a positive integer $r$, let $R(r)$ mean that $r^2$, $r^2+1$ and $r^2+2$ are all semiprimes. If $R(r)$ holds, then $p=(r^2+1)/2$ is an integer and $R(p)$ is false. In other words, at least one of $p^2,p^2+1,p^2+2$ is not a semiprime.",
+          "title": "Dividing the middle term by two rules out another semiprime triple",
+          "value": "The exclusion covers every initial run and explains the choice of the last term in the linked construction."
+        },
+        "zh": {
+          "statement": "半素数指两个素数的乘积，允许两个素数相同。对正整数 $r$，记 $R(r)$ 表示 $r^2$、$r^2+1$、$r^2+2$ 都是半素数。 若 $R(r)$ 成立，则 $p=(r^2+1)/2$ 是整数，且 $R(p)$ 不成立。也就是说，$p^2,p^2+1,p^2+2$ 中至少有一个不是半素数。",
+          "title": "连续三个半素数的中项除以二不能引出下一组",
+          "value": "这个排除结论对每一组都成立，解释了构造中选取末项的原因。"
+        }
+      }
+    }
+  }
 }
