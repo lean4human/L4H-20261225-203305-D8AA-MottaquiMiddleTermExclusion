@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "semiprimes",
+      "id": "semiprime",
+      "lean_fragment": "p.Prime ∧ q.Prime ∧ n = p * q",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "r^2, r^2+1, r^2+2",
+      "id": "triple",
+      "lean_fragment": "mkSemiprime (r ^ 2) ∧ mkSemiprime (r ^ 2 + 1) ∧ mkSemiprime (r ^ 2 + 2)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For r in A179502",
+      "id": "initial",
+      "lean_fragment": "∀ r : ℕ, mkRun r",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "p = (r^2+1)/2",
+      "id": "half",
+      "lean_fragment": "∃ p : ℕ, 2 * p = r ^ 2 + 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "p is never a term of A179502",
+      "id": "exclusion",
+      "lean_fragment": "¬ mkRun p",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-e9f5695baf8dab327f376918fdef7fe8ad8e314f",
+  "reading": {
+    "en": {
+      "contribution": "The exclusion covers every initial run and explains the choice of the last term in the linked construction.",
+      "credit": "Mottaqui Karim states and proves this exclusion in the second comment of A398403, using the sequence introduced by Zak Seidov.",
+      "motivation": "Can the middle term produce the next base instead?",
+      "statement": "A semiprime is a product of two primes, which may coincide. For a positive integer $r$, let $R(r)$ mean that $r^2$, $r^2+1$ and $r^2+2$ are all semiprimes. If $R(r)$ holds, then $p=(r^2+1)/2$ is an integer and $R(p)$ is false. In other words, at least one of $p^2,p^2+1,p^2+2$ is not a semiprime.",
+      "title": "Dividing the middle term by two rules out another semiprime triple"
+    },
+    "zh": {
+      "contribution": "这个排除结论对每一组都成立，解释了构造中选取末项的原因。",
+      "credit": "Mottaqui Karim 在 A398403 的第二条评论中陈述并证明了这一排除结论，所用数列由 Zak Seidov 提出。",
+      "motivation": "能否从中项得到下一组的起点？",
+      "statement": "半素数指两个素数的乘积，允许两个素数相同。对正整数 $r$，记 $R(r)$ 表示 $r^2$、$r^2+1$、$r^2+2$ 都是半素数。 若 $R(r)$ 成立，则 $p=(r^2+1)/2$ 是整数，且 $R(p)$ 不成立。也就是说，$p^2,p^2+1,p^2+2$ 中至少有一个不是半素数。",
+      "title": "连续三个半素数的中项除以二不能引出下一组"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-203305-D8AA-MottaquiMiddleTermExclusion",
+  "review_scope": {
+    "boundary_cases": "The natural numbers zero and one cannot begin a run. The premise places no restriction on a later run.",
+    "correspondence": {
+      "conclusion": "The middle term is twice an integer whose square cannot begin another run.",
+      "correspondence": "An exact doubling equation defines the required quotient without rounding. Negation applies to the conjunction of all three tests.",
+      "definitions": "The two existential prime factors may coincide. The three tests apply at the square and its two immediate successors. The run condition excludes zero and one because their squares are not semiprimes.",
+      "hypotheses": "Any natural number whose square begins such a run.",
+      "reviewer": "site-review-cinSJk2NZeI9ja6rwFqL4-0yvUcEjDa4Yq_2IL2Dn6A",
+      "scope": "The natural numbers zero and one cannot begin a run. The premise places no restriction on a later run.",
+      "source_statement": "A semiprime is a product of two primes, which may coincide. For a positive integer $r$, let $R(r)$ mean that $r^2$, $r^2+1$ and $r^2+2$ are all semiprimes. If $R(r)$ holds, then $p=(r^2+1)/2$ is an integer and $R(p)$ is false. In other words, at least one of $p^2,p^2+1,p^2+2$ is not a semiprime."
+    },
+    "dependencies": "Natural numbers, divisibility, primality, powers, finite lists and the cardinality of a bounded set.",
+    "domains": "The two existential prime factors may coincide. The three tests apply at the square and its two immediate successors. The run condition excludes zero and one because their squares are not semiprimes.",
+    "nonvacuity": "The first base in Seidov’s list is eleven.",
+    "preparer": "site-publication-e9f5695baf8dab327f376918fdef7fe8ad8e314f",
+    "reviewer": "site-review-cinSJk2NZeI9ja6rwFqL4-0yvUcEjDa4Yq_2IL2Dn6A",
+    "source_sha256": "53d4989ff34462ed5b2cf621712715f8be1eec9fb18bdfe2ac6d64432cfd40b4",
+    "target_digest": "12c80895c98eb7f60e1a9415de3a136c11daacb0e4cc2f9e688f57d32b0390bd"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Mottaqui Karim"
+    ],
+    "locator": "Mottaqui Karim, OEIS A398403, revision twelve, line seven, opening assertion about the middle term of a run, with the run convention on line six.",
+    "path": "README.md",
+    "prior_credit": "Mottaqui Karim states and proves this exclusion in the second comment of A398403, using the sequence introduced by Zak Seidov.",
+    "revision": "e9f5695baf8dab327f376918fdef7fe8ad8e314f",
+    "sha256": "53d4989ff34462ed5b2cf621712715f8be1eec9fb18bdfe2ac6d64432cfd40b4"
+  },
+  "source_digest": "53d4989ff34462ed5b2cf621712715f8be1eec9fb18bdfe2ac6d64432cfd40b4",
+  "sources": {
+    "README.md": {
+      "sha256": "53d4989ff34462ed5b2cf621712715f8be1eec9fb18bdfe2ac6d64432cfd40b4"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.SetTheory.Cardinal.Finite\n\ndef mkSemiprime (n : ℕ) : Prop :=\n  ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ n = p * q\n\ndef mkRun (r : ℕ) : Prop :=\n  mkSemiprime (r ^ 2) ∧ mkSemiprime (r ^ 2 + 1) ∧ mkSemiprime (r ^ 2 + 2)\n\ndef wishpool_target_prop : Prop :=\n  ∀ r : ℕ, mkRun r → ∃ p : ℕ, 2 * p = r ^ 2 + 1 ∧ ¬ mkRun p\n",
+    "state": "preparing",
+    "target_digest": "12c80895c98eb7f60e1a9415de3a136c11daacb0e4cc2f9e688f57d32b0390bd"
+  },
+  "target_id": "proposition"
+}
