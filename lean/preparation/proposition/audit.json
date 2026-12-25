@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The square of two is a semiprime but the rest of that example fails the run.",
+      "clause": "semiprime",
+      "conclusion": "The definition supports both the starting square and the prime-cofactor arguments.",
+      "definitions": "The semiprime predicate permits the same prime twice and demands their exact product.",
+      "dependencies": "Primality and product uniqueness justify the projection to the adjacent cofactors.",
+      "hypotheses": "No condition of distinctness or ordering is included.",
+      "nonvacuity": "The example with starting prime eleven supplies a nonvacuous initial run.",
+      "quantifiers": "The witnesses are two natural prime factors for each of the three integers.",
+      "scope_and_credit": "The fixed companion entry and Karim's source use this usual square-inclusive definition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Even prime and prime three fail an adjacent test, so the original run starts at least at five.",
+      "clause": "triple",
+      "conclusion": "The target rules out at least one of the three tests at the middle cofactor.",
+      "definitions": "The same ordered conjunction defines a run for the original and proposed next arguments.",
+      "dependencies": "The three terms and factor two of the middle term are addressed in the fixed proof.",
+      "hypotheses": "All three semiprime tests apply, with no condition on a later successor by three.",
+      "nonvacuity": "The first run in the companion entry supplies a genuine instance of the assumptions.",
+      "quantifiers": "The source condition covers the square and its next two consecutive natural integers.",
+      "scope_and_credit": "The source's external sequence definition supplies this scope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The cases zero, one, two and three violate the initial premise.",
+      "clause": "initial",
+      "conclusion": "The resulting exclusion applies even if the usual divide-by-three successor fails.",
+      "definitions": "Membership in Seidov's sequence is the complete run predicate.",
+      "dependencies": "The written proof uses primality and the first run only, agreeing with this general domain.",
+      "hypotheses": "The initial membership alone is required without requiring a linked pair.",
+      "nonvacuity": "The target domain includes valid initial runs outside the later linked sequence.",
+      "quantifiers": "The statement applies to every natural starting value satisfying the three tests.",
+      "scope_and_credit": "The opening of the second source comment explicitly applies to Seidov's sequence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The excluded even base two cannot make a distinct incompatible case.",
+      "clause": "half",
+      "conclusion": "The target proves existence of the same integer as the displayed half of the middle term.",
+      "definitions": "The proposed number is specified by the equality of twice it with the middle term.",
+      "dependencies": "The oddness from primality above two yields integrality and natural-number uniqueness.",
+      "hypotheses": "The initial odd prime makes the numerator even and the equality is exact.",
+      "nonvacuity": "The first valid initial run gives a definite positive middle cofactor.",
+      "quantifiers": "The target selects one natural proposed successor from each initial run.",
+      "scope_and_credit": "The source's second comment announces this exact proposed successor.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the smallest permitted prime the smaller factor is at least nine before division.",
+      "clause": "exclusion",
+      "conclusion": "Their quotient after dividing by three has two factors greater than one, which rules out the final semiprimality.",
+      "definitions": "The negated assertion is the same three-semiprime predicate used in the hypothesis.",
+      "dependencies": "The factored fourth-degree identity and the residues modulo three give the source proof.",
+      "hypotheses": "The source checks that one of the two displayed factors contains exactly the required factor of three.",
+      "nonvacuity": "The initial conditional claim is meaningful since the first observed run exists.",
+      "quantifiers": "The conclusion applies to the proposed middle cofactor at every valid start.",
+      "scope_and_credit": "The exact exclusion is proved in the second comment by Karim.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "07fb64ab8253157d8719817fc72675e4cb084bc6cd9b5aeb2b8e5a2d0ba480cd",
+  "repository": "lean4human/L4H-20261225-203305-D8AA-MottaquiMiddleTermExclusion",
+  "reviewer_operation": "site-review-cinSJk2NZeI9ja6rwFqL4-0yvUcEjDa4Yq_2IL2Dn6A",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The full source assertion compares Seidov's run at a general initial prime with the three tests at the exact half of its middle term. I reconstructed the proof using the exclusions of the small starting primes, oddness, the displayed fourth-degree identity, and the nontrivial factors of the third cofactor. Both formulations demand no further link from the original start.",
+  "source_digest": "53d4989ff34462ed5b2cf621712715f8be1eec9fb18bdfe2ac6d64432cfd40b4",
+  "target_id": "proposition"
+}
